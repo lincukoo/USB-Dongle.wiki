@@ -2,7 +2,7 @@ This is a universal Zigbee USB dongle. It can be used as a Zigbee gateway in Hom
 [Zigbee USB dongle](https://github.com/lincukoo/USB-GZ91-MG21/tree/main/firmware)  
 
 The dongle is pre-flashed with coordinator firmware, you can also flash repeater firmware to extend the network range.  
-[where is the firmware](https://github.com/lincukoo/USB-GZ91-MG21/tree/main/firmware)  
+[Firmware](https://github.com/lincukoo/USB-GZ91-MG21/tree/main/firmware)  
 
 
 The dongle support a variety of common systems, like Linux, Ubuntu, Raspbian, Windows, macOS (Windows and macOS require corresponding driver installation).Raspberry Pi (Linux) is recommended.
