@@ -11,20 +11,20 @@ http://x.x.x.x:8123 (x.x.x.x is the IP address of home assistant)
 
 ## 1.	ZHA(Zigbee Home Automation)  
 ① Insert the dongle and add ZHA Integration  
-<img width="606" height="352" alt="image" src="https://github.com/user-attachments/assets/afb6cd9d-bfb7-4402-9abd-d39cb10a069d" />
+<img width="606" height="352" alt="image" src="https://github.com/user-attachments/assets/afb6cd9d-bfb7-4402-9abd-d39cb10a069d" />  
 <img width="503" height="234" alt="image" src="https://github.com/user-attachments/assets/9e357a4a-fd34-4538-aaa2-cbb3ea9ae448" />  
 ② Configuration for the dongle:  
 Serial Device Path: /dev/ttyUSB0 - USB Serial  
 Detail configuration, please refer below:  
 <img width="389" height="287" alt="image" src="https://github.com/user-attachments/assets/b0224b38-e41f-43f1-a715-b2915adb4023" />  
-<img width="517" height="438" alt="image" src="https://github.com/user-attachments/assets/6b0298b1-85cf-4f5d-a5ab-79b623ea290b" />
-<img width="404" height="451" alt="image" src="https://github.com/user-attachments/assets/6db261bc-e2e8-44bb-97bc-d344f610edb4" />
+<img width="517" height="438" alt="image" src="https://github.com/user-attachments/assets/6b0298b1-85cf-4f5d-a5ab-79b623ea290b" />  
+<img width="404" height="451" alt="image" src="https://github.com/user-attachments/assets/6db261bc-e2e8-44bb-97bc-d344f610edb4" />  
 <img width="403" height="351" alt="image" src="https://github.com/user-attachments/assets/6de3ca7e-0157-42bd-9b15-464afd997ac2" />  
 ③ Add sub-devices to the gateway dongle,refer as below:  
-<img width="606" height="359" alt="image" src="https://github.com/user-attachments/assets/5d5d3047-7048-4d77-925b-707824cc09ec" />
-<img width="606" height="263" alt="image" src="https://github.com/user-attachments/assets/04cb56b0-8238-4939-b39f-cea60cf9c36a" />
-<img width="606" height="162" alt="image" src="https://github.com/user-attachments/assets/b474b856-3c54-4965-8ca2-4a61ae641b6c" />
-<img width="606" height="430" alt="image" src="https://github.com/user-attachments/assets/6a534b4f-c13a-4147-ab9f-f73c06dce4c3" />
+<img width="606" height="359" alt="image" src="https://github.com/user-attachments/assets/5d5d3047-7048-4d77-925b-707824cc09ec" />  
+<img width="606" height="263" alt="image" src="https://github.com/user-attachments/assets/04cb56b0-8238-4939-b39f-cea60cf9c36a" />  
+<img width="606" height="162" alt="image" src="https://github.com/user-attachments/assets/b474b856-3c54-4965-8ca2-4a61ae641b6c" />  
+<img width="606" height="430" alt="image" src="https://github.com/user-attachments/assets/6a534b4f-c13a-4147-ab9f-f73c06dce4c3" />  
 <img width="532" height="512" alt="image" src="https://github.com/user-attachments/assets/7f3d8106-b012-4d54-bf08-1c42bc1788af" />  
 ## 2.	Zigbee2MQTT  
 Note 1:  
@@ -34,7 +34,7 @@ Go back to the Add-on store, click ⋮ → Repositories, fill in
 https://github.com/zigbee2mqtt/hassio-zigbee2mqtt and click Add → Close.  
 ① Insert the dongle and add Zigbee2MQTT add-ons  
 <img width="605" height="360" alt="image" src="https://github.com/user-attachments/assets/5c972538-00e8-432c-8141-9b590b9d4626" />  
-<img width="605" height="277" alt="image" src="https://github.com/user-attachments/assets/679b5679-bb2d-41ab-8c77-129e2a814b84" />  
+<img width="605" height="277" alt="image" src="https://github.com/user-attachments/assets/679b5679-bb2d-41ab-8c77-129e2a814b84" />   
 <img width="605" height="213" alt="image" src="https://github.com/user-attachments/assets/e1f541e9-3a82-48a2-96b7-6b76b8a4678c" />  
 <img width="606" height="183" alt="image" src="https://github.com/user-attachments/assets/50e2b5d2-0f1d-431a-970d-3e8f3c502ff1" />  
 ② Configuration for the dongle:  
