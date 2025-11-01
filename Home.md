@@ -5,9 +5,7 @@ The dongle is pre-flashed with coordinator firmware, you can also flash repeater
 [where is the firmware](https://github.com/lincukoo/USB-GZ91-MG21/tree/main/firmware)  
 
 
-The dongle support a variety of common systems, like Linux, Ubuntu, Raspbian, Windows, macOS (Windows and macOS require corresponding driver installation).
-
-Raspberry Pi (Linux) is recommended, if you use Windows or macOS, you need to install Driver first.
+The dongle support a variety of common systems, like Linux, Ubuntu, Raspbian, Windows, macOS (Windows and macOS require corresponding driver installation).Raspberry Pi (Linux) is recommended, if you use Windows or macOS, you need to install Driver first.
 
 
 
