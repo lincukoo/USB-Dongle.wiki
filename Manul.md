@@ -27,6 +27,33 @@ Detail configuration, please refer below:
 <img width="606" height="430" alt="image" src="https://github.com/user-attachments/assets/6a534b4f-c13a-4147-ab9f-f73c06dce4c3" />
 <img width="532" height="512" alt="image" src="https://github.com/user-attachments/assets/7f3d8106-b012-4d54-bf08-1c42bc1788af" />  
 ## 2.	Zigbee2MQTT  
+Note 1:  
+If you don't have an MQTT broker yet; in Home Assistant go to Settings → Add-ons → Add-on store and install the Mosquitto broker add-on, then start it.  
+Note 2:  
+Go back to the Add-on store, click ⋮ → Repositories, fill in
+https://github.com/zigbee2mqtt/hassio-zigbee2mqtt and click Add → Close.  
+① Insert the dongle and add Zigbee2MQTT add-ons  
+<img width="605" height="360" alt="image" src="https://github.com/user-attachments/assets/5c972538-00e8-432c-8141-9b590b9d4626" />  
+<img width="605" height="277" alt="image" src="https://github.com/user-attachments/assets/679b5679-bb2d-41ab-8c77-129e2a814b84" />  
+<img width="605" height="213" alt="image" src="https://github.com/user-attachments/assets/e1f541e9-3a82-48a2-96b7-6b76b8a4678c" />  
+<img width="606" height="183" alt="image" src="https://github.com/user-attachments/assets/50e2b5d2-0f1d-431a-970d-3e8f3c502ff1" />  
+② Configuration for the dongle:  
+mqtt:  
+base_topic: zigbee2mqtt  
+server: mqtt://192.168.2.142:1883 (the IP address of the mqtt server)   
+user: mqtt (username of the mqtt server)  
+password: mqtt (password of the mqtt server)  
+client_id: zigbee2mqtt  
+serial:  
+port: /dev/ttyUSB0  
+adapter: ember  
+
+
+
+
+
+
+
 
 
 
