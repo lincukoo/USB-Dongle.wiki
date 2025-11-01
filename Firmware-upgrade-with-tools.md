@@ -8,7 +8,7 @@ Setup the serial port’s parameter and click “New setting”:
 2.Dongle Enter Bootloader Mode.   
 Keep pressing the Boot button, restart the device, and release the Boot button after Dongle enters the serial port Bootloader, then enter 1.  
 <img width="394" height="321" alt="image" src="https://github.com/user-attachments/assets/c9d275b5-8a9b-4acd-90e1-065e71349cb4" />  
-3.Click “File->Transfer->XMODEM->Send…”, select local downloaded firmware.  
+3.Click “File->Transfer->XMODEM->Send…”, select local downloaded firmware. [firmware](https://github.com/lincukoo/USB-Dongle/tree/main/firmware) 
 Note: You should complete this step before the end of the progress bar displayed as the character "C". Otherwise, an error will be reported, and you need to re-enter 1.  
 <img width="392" height="391" alt="image" src="https://github.com/user-attachments/assets/40de9a17-0944-4dad-8b3b-d61093c551c0" />  
 4.Download completed when it shows the progress in 100%.  
