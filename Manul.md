@@ -47,6 +47,18 @@ client_id: zigbee2mqtt
 serial:  
 port: /dev/ttyUSB0  
 adapter: ember  
+<img width="605" height="247" alt="image" src="https://github.com/user-attachments/assets/790e0692-ff18-4bc1-8ddd-e0a3dc921f64" />  
+<img width="605" height="221" alt="image" src="https://github.com/user-attachments/assets/e40ea90e-6313-45e5-b939-390ea64b54bc" />  
+<img width="606" height="286" alt="image" src="https://github.com/user-attachments/assets/a32e3791-b136-440b-8828-d830a4912627" />  
+③ Add sub-devices to the gateway dongle,refer as below:  
+<img width="606" height="279" alt="image" src="https://github.com/user-attachments/assets/994c29ec-deec-4af6-9a08-1f7f74e22bd4" />  
+<img width="605" height="271" alt="image" src="https://github.com/user-attachments/assets/d40e2c3e-c0fe-4168-8a55-3f317ff9784d" />  
+<img width="605" height="225" alt="image" src="https://github.com/user-attachments/assets/9409e261-8906-4b26-bd7d-8178e5f48a47" />
+
+
+
+
+
 
 
 
