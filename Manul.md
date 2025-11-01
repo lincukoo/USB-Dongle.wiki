@@ -9,6 +9,14 @@ Note：Before setup device, you need make sure the Home Assistant system has bee
 
 http://x.x.x.x:8123 (x.x.x.x is the IP address of home assistant)  
 
-## 1.	ZHA(Zigbee Home Automation)
+## 1.	ZHA(Zigbee Home Automation)  
+① Insert the dongle and add ZHA Integration  
+<img width="606" height="352" alt="image" src="https://github.com/user-attachments/assets/afb6cd9d-bfb7-4402-9abd-d39cb10a069d" />
+<img width="503" height="234" alt="image" src="https://github.com/user-attachments/assets/9e357a4a-fd34-4538-aaa2-cbb3ea9ae448" />  
+② Configuration for the dongle:  
+Serial Device Path: /dev/ttyUSB0 - USB Serial
+Detail configuration, please refer below:
+
+
 
 
