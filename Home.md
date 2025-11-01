@@ -5,7 +5,7 @@ The dongle is pre-flashed with coordinator firmware, you can also flash repeater
 [Firmware](https://github.com/lincukoo/USB-GZ91-MG21/tree/main/firmware)  
 
 
-The dongle support a variety of zigbee end devices,such as:  
+### The dongle support a variety of zigbee end devices,such as:  
 [PIR Sensor](https://github.com/lincukoo/USB-GZ91-MG21/tree/main/firmware)  
 [Door/window Sensor](https://github.com/lincukoo/USB-GZ91-MG21/tree/main/firmware)  
   
